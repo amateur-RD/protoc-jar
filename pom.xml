@@ -5,9 +5,9 @@
   <groupId>com.github.os72</groupId>
   <artifactId>protoc-jar</artifactId>
   <packaging>jar</packaging>
-  <version>3.11.4</version>
+  <version>3.17.2</version>
   <name>protoc-jar</name>
-  <url>https://github.com/os72/protoc-jar</url>
+  <url>https://github.com/amateur-RD/protoc-jar</url>
   <description>Protocol Buffers compiler - executable JAR and API</description>
 
   <parent>
@@ -15,6 +15,15 @@
 	<artifactId>oss-parent</artifactId>
 	<version>9</version>
   </parent>
+
+	<!-- 其他配置... -->
+	<distributionManagement>
+		<repository>
+			<id>github</id> <!-- 仓库ID，需与settings.xml中的server.id一致 -->
+			<name>GitHub Packages</name>
+			<url>https://maven.pkg.github.com/amateur-RD/protoc-jar</url>
+		</repository>
+	</distributionManagement>
 
   <licenses>
 	<license>
@@ -29,12 +38,16 @@
 	  <id>os72</id>
 	  <name>Oliver Suciu</name>
 	</developer>
+	<developer>
+	  <id>rd</id>
+	  <name>ycheng</name>
+	</developer>
   </developers>
 
   <scm>
-	<connection>scm:git:git@github.com:os72/protoc-jar.git</connection>
-	<developerConnection>scm:git:git@github.com:os72/protoc-jar.git</developerConnection>
-	<url>git@github.com:os72/protoc-jar.git</url>
+	<connection>scm:git:git@github.com:amateur-RD/protoc-jar.git</connection>
+	<developerConnection>scm:git:git@github.com:amateur-RD/protoc-jar.git</developerConnection>
+	<url>git@github.com:amateur-RD/protoc-jar.git</url>
   </scm>
 
   <dependencies>
@@ -54,8 +67,8 @@
 		  <artifactId>maven-compiler-plugin</artifactId>
 		  <version>3.0</version>
 		  <configuration>
-			<source>1.5</source>
-			<target>1.5</target>
+			<source>1.8</source>
+			<target>1.8</target>
 		  </configuration>
 		</plugin>
 		<plugin>

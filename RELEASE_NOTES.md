@@ -1,6 +1,10 @@
 protoc-jar release notes
 ========================
 
+#### 3.17.2 (6-11-2025)
+* Upgrade to protoc 3.17.2
+* Support proto3 optional fields
+
 #### 3.11.4 (7-Mar-2020)
 * Upgrade to protoc 3.11.4
 * Shading fix for version 3.11.1 or higher (issue #78)

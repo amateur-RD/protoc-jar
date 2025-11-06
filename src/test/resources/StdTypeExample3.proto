@@ -9,4 +9,5 @@ import "google/protobuf/timestamp.proto";
 message Example {
   google.protobuf.Any any = 1;
   google.protobuf.Timestamp ts = 2;
+  optional int32 age = 3;
 }

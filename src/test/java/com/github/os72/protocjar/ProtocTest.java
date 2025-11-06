@@ -84,7 +84,7 @@ public class ProtocTest
 		{
 			String outDir = "target/test-protoc-stdtypes";
 			new File(outDir).mkdirs();
-			String[] args = {"-v3.11.4", "--include_std_types", "-I.", "--java_out="+outDir, sStdTypeExampleFile3};
+			String[] args = {"-v3.17.2", "--include_std_types", "-I.", "--java_out="+outDir, sStdTypeExampleFile3};
 			assertEquals(0, Protoc.runProtoc(args));
 		}
 	}
